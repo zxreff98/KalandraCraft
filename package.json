@@ -1,0 +1,25 @@
+{
+  "name": "affixsmith",
+  "version": "0.32.0",
+  "description": "Crafting helper and price checker for Path of Exile 2. Hover an item, press a key: see what it's worth, what it can become and how to get there.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "author": "Zeref",
+  "homepage": "https://github.com/zxreff98/KalandraCraft#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zxreff98/KalandraCraft.git"
+  },
+  "bugs": {
+    "url": "https://github.com/zxreff98/KalandraCraft/issues"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "main": "dist/main.cjs",
+  "dependencies": {
+    "koffi": "^3.5.0",
+    "uiohook-napi": "^1.5.5"
+  }
+}
