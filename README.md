@@ -6,11 +6,16 @@ A crafting helper and live trade price-checker overlay for **Path of Exile 2**, 
 
 ## Instructions
 
-### 1. Download & Install
-1. Download **`KalandraCraft.zip`** (or **`KalandraCraft-Setup.exe`**) from the [Latest Release](https://github.com/zxreff98/KalandraCraft/releases/latest).
-2. Extract `KalandraCraft.zip` if you downloaded the archive.
-3. Run **`KalandraCraft-Setup.exe`**.
-   - The installer automatically closes any previous running instance, extracts the application to `%LOCALAPPDATA%\Programs\KalandraCraft`, creates Desktop and Start Menu shortcuts, and launches `KalandraCraft.exe`.
+### 1. Download & Run
+Choose either option from the [Latest Release](https://github.com/zxreff98/KalandraCraft/releases/latest):
+
+- **Portable (`KalandraCraft.zip` — No Installation):**
+  1. Download and extract **`KalandraCraft.zip`** to any folder.
+  2. Run **`KalandraCraft.exe`** directly.
+
+- **Installer (`KalandraCraft-Setup.exe` — With Installation):**
+  1. Download and run **`KalandraCraft-Setup.exe`**.
+  2. The installer automatically closes any previous running instance, installs to `%LOCALAPPDATA%\Programs\KalandraCraft`, creates Desktop and Start Menu shortcuts, and launches `KalandraCraft.exe`.
 
 ### 2. Usage
 - Launch **Path of Exile 2** and keep **KalandraCraft** running in the system tray.
